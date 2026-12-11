@@ -53,9 +53,9 @@ nvPM and sulphur benefits are not monetised (no coefficients in the course data)
 Population is scaled uniformly (assumes equal growth in all regions).
 
 Files
-main.py - full pipeline (Basic, Advanced, SAF assessment).
+main.py - full pipeline (Basic, Advanced)
 
-uncertainty_runs.py - one-at-a-time sensitivity runs for the report's uncertainty table (optional).
+saf_assessment - SAF Cost-Benefit Assessment
 
 README.md - this file.
 
