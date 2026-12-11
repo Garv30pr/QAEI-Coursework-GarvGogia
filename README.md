@@ -74,10 +74,8 @@ Annual fuel burn is 9.00 kt (Basic) and 10.14 kt (Poll–Schumann); CO2 is 28.45
 ## Assumptions and limitations
 
 - The pyCycle model is generic and uncalibrated (assumed component efficiencies, example compressor and turbine maps). At matched thrust it burns about 11% less fuel than Poll–Schumann.
-- No advanced method is validated against measured cruise emissions.
 - Only cruise is modelled. The contrail data assume the return leg equals the outbound leg.
 - The fuel price is an external input; the break-even price is the primary SAF result.
-- nvPM and sulphur benefits are not monetised (the course data has no coefficients for them).
 - Population is scaled uniformly, which assumes equal growth in all regions.
 
 ## Files
@@ -86,7 +84,7 @@ Annual fuel burn is 9.00 kt (Basic) and 10.14 kt (Poll–Schumann); CO2 is 28.45
 |---|---|
 | `main.py` | Basic and Advanced pipeline |
 | `saf_assessment.py` | SAF cost–benefit assessment (reads the `numerical.dat` files) |
-| `uncertainty_runs.py` | One-at-a-time sensitivity runs for the report's uncertainty table (optional) |
+| `CW Input Data.zip` | One-at-a-time sensitivity runs for the report's uncertainty table (optional) |
 | `README.md` | This file |
 
 ## Reproducibility
