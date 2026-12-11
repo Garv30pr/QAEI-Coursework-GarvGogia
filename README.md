@@ -50,7 +50,7 @@ Results are written to the parent of the data folder.
 python saf_assessment.py "path/to/results_folder" [jet_price_usd_per_bbl]
 ```
 
-## Outputs
+## Outputs attached for reference
 
 | Folder | Contents |
 |---|---|
